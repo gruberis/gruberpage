@@ -1,7 +1,9 @@
 /**
  * doctor gruber — Main Script
- * Sekce: Custom Cursor, Nav, Equalizer, Reveal Animations,
- *        Counter, Glitch, Form Validation, Back To Top
+ * Sekce: Nav, Equalizer, Reveal Animations, Counter,
+ *        Gallery/Lightbox, FAQ, Form Validation, Back To Top,
+ *        Scroll Progress, Magnetic Buttons, Text Scramble,
+ *        Card Tilt, Smooth Scroll
  */
 
 'use strict';
@@ -20,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Init modules
   initScrollProgress();
-  initCustomCursor();
   initNavigation();
   initEqualizer();
   initRevealAnimations();
@@ -37,82 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ============================================================
-   1. CUSTOM CURSOR
-   ============================================================ */
-function initCustomCursor() {
-  const cursor   = document.getElementById('cursor');
-  const follower = document.getElementById('cursorFollower');
-  if (!cursor || !follower) return;
-  if (window.matchMedia('(hover: none)').matches) return;
-
-  let mX = 0, mY = 0;   // aktuální pozice myši
-  let fX = 0, fY = 0;   // smooth follower pozice
-  let firstMove = false;
-
-  // RAF smyčka — follower lerp (0.28 = rychlý ale plynulý, ne gumový)
-  function tick() {
-    fX += (mX - fX) * 0.28;
-    fY += (mY - fY) * 0.28;
-    follower.style.left = fX + 'px';
-    follower.style.top  = fY + 'px';
-    requestAnimationFrame(tick);
-  }
-  tick();
-
-  document.addEventListener('mousemove', (e) => {
-    mX = e.clientX;
-    mY = e.clientY;
-
-    // Dot — skok přímo na myš (žádný lag)
-    cursor.style.left = mX + 'px';
-    cursor.style.top  = mY + 'px';
-
-    // Při prvním pohybu: teleport followeru + zobrazení
-    if (!firstMove) {
-      firstMove = true;
-      fX = mX; fY = mY;
-      cursor.classList.add('is-visible');
-      follower.classList.add('is-visible');
-    }
-  });
-
-  // Hover expand — event delegation přes document
-  document.addEventListener('mouseover', (e) => {
-    if (e.target.closest('a, button, .gallery__item, .home-gallery__item, .social-link, .tag, .btn, .feature-card, .booking-type, .genre-card, .stat-big, .faq__question, .booking-type__tag, .nav__logo')) {
-      follower.classList.add('is-hovered');
-    }
-  });
-  document.addEventListener('mouseout', (e) => {
-    if (e.target.closest('a, button, .gallery__item, .home-gallery__item, .social-link, .tag, .btn, .feature-card, .booking-type, .genre-card, .stat-big, .faq__question, .booking-type__tag, .nav__logo')) {
-      follower.classList.remove('is-hovered');
-    }
-  });
-
-  // Click stisk
-  document.addEventListener('mousedown', () => {
-    cursor.classList.add('is-clicking');
-    follower.classList.add('is-clicking');
-  });
-  document.addEventListener('mouseup', () => {
-    cursor.classList.remove('is-clicking');
-    follower.classList.remove('is-clicking');
-  });
-
-  // Skrýt při opuštění okna
-  document.addEventListener('mouseleave', () => {
-    cursor.classList.remove('is-visible');
-    follower.classList.remove('is-visible');
-  });
-  document.addEventListener('mouseenter', () => {
-    if (firstMove) {
-      cursor.classList.add('is-visible');
-      follower.classList.add('is-visible');
-    }
-  });
-}
-
-/* ============================================================
-   2. NAVIGATION
+   1. NAVIGATION
    ============================================================ */
 function initNavigation() {
   const nav       = document.getElementById('nav');
@@ -177,7 +103,7 @@ function initNavigation() {
 }
 
 /* ============================================================
-   3. ANIMATED EQUALIZER BARS
+   2. ANIMATED EQUALIZER BARS
    ============================================================ */
 function initEqualizer() {
   const eq = document.getElementById('equalizer');
@@ -203,7 +129,7 @@ function initEqualizer() {
 }
 
 /* ============================================================
-   4. REVEAL ANIMATIONS (Intersection Observer)
+   3. REVEAL ANIMATIONS (Intersection Observer)
    ============================================================ */
 function initRevealAnimations() {
   const revealEls = document.querySelectorAll('.reveal');
@@ -242,7 +168,7 @@ function initRevealAnimations() {
 }
 
 /* ============================================================
-   5. ANIMATED COUNTERS
+   4. ANIMATED COUNTERS
    ============================================================ */
 function initCounters() {
   // Covers: .stat__num (old single-page), .stats-ribbon__num (homepage), .stat-big__num (about)
@@ -285,7 +211,7 @@ function initCounters() {
 }
 
 /* ============================================================
-   6. FAQ ACCORDION
+   5. FAQ ACCORDION
    ============================================================ */
 function initFaqAccordion() {
   const faqContainer = document.getElementById('faq');
@@ -320,7 +246,7 @@ function initFaqAccordion() {
 }
 
 /* ============================================================
-   7. GALLERY – LIGHTBOX s šipkami, klávesnicí a swipem
+   6. GALLERY – LIGHTBOX s šipkami, klávesnicí a swipem
    ============================================================ */
 function initGallery() {
   const items = Array.from(document.querySelectorAll('.gallery__item'));
