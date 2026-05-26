@@ -521,7 +521,7 @@ function initContactForm() {
       if (btnIcon)    btnIcon.style.display = 'none';
     }
 
-    // Odeslání na Formspree → přijde email na gruberhonzab095@gmail.com
+    // Odeslání na Formspree → přijde email na booking@doctorgruber.cz
     let sendOk = false;
     try {
       const eventTypeEl = document.getElementById('eventType');
