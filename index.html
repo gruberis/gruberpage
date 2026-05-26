@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="doctor gruber — DJ & Producer. Techno, Hardcore, Electronic Music. Book now." />
+  <title>doctor gruber</title>
+  <!-- Open Graph — nahraď doménu po nasazení: https://doctorgruber.cz -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="doctor gruber" />
+  <meta property="og:title"       content="doctor gruber — DJ & Producer" />
+  <meta property="og:description" content="5 let produkce. Přes rok za decky. Techno, hardcore a energie, která nepustí." />
+  <meta property="og:url"         content="https://doctorgruber.cz/" />
+  <meta property="og:image"       content="https://doctorgruber.cz/foto-hero-background.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="doctor gruber — DJ & Producer" />
+  <meta name="twitter:description" content="5 let produkce. Přes rok za decky. Techno, hardcore a energie, která nepustí." />
+  <meta name="twitter:image"       content="https://doctorgruber.cz/foto-hero-background.jpg" />
+  <!-- Preload LCP hero image -->
+  <link rel="preload" as="image" href="foto-v-klubu-3.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-text glitch" data-text="dg">dg</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="booking.html" class="nav__link">Booking</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__scanlines" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+
+      <!-- LEFT: text content -->
+      <div class="hero__content">
+        <p class="hero__eyebrow animate-in" data-delay="0">
+          <span class="mono">// TECHNO · HARDCORE · BEATS</span>
+        </p>
+        <h1 class="hero__title glitch-title animate-in" data-delay="1" data-text="doctor gruber">
+          doctor<br /><span class="accent-text">gruber</span>
+        </h1>
+        <p class="hero__subtitle animate-in" data-delay="2">
+          5 Years of Beats.<br />
+          <span class="accent-light">1 Year of Pure Energy</span> Behind the Decks.
+        </p>
+        <div class="hero__ctas animate-in" data-delay="3">
+          <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" class="btn btn--ghost" target="_blank" rel="noopener">
+            <span>Listen on Spotify</span>
+            <i class="fab fa-spotify"></i>
+          </a>
+          <a href="https://www.instagram.com/doctor__gruber_/" class="btn btn--ghost" target="_blank" rel="noopener">
+            <i class="fab fa-instagram"></i>
+            <span>@doctor__gruber_</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: photo card -->
+      <div class="hero__photo animate-in" data-delay="2">
+        <div class="hero__photo-frame">
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-3-sm.webp 800w, foto-v-klubu-3.webp 4000w" sizes="(max-width: 768px) 100vw, 50vw" />
+            <img src="foto-v-klubu-3.jpg" alt="doctor gruber" class="hero__photo-img" id="heroBgImg" style="object-position: center 25%;" width="4000" height="6000" />
+          </picture>
+          <div class="hero__photo-overlay"></div>
+          <div class="hero__photo-corner hero__photo-corner--tl"></div>
+          <div class="hero__photo-corner hero__photo-corner--br"></div>
+          <span class="hero__photo-tag mono">LIVE · 2025</span>
+        </div>
+        <div class="hero__photo-deco" aria-hidden="true"></div>
+      </div>
+
+    </div>
+
+    <div class="equalizer" aria-hidden="true" id="equalizer"></div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__inner">
+        <span>TECHNO &nbsp;·&nbsp; HARDCORE &nbsp;·&nbsp; BEATS &nbsp;·&nbsp; ENERGY &nbsp;·&nbsp; DOCTOR GRUBER &nbsp;·&nbsp; DARK &nbsp;·&nbsp; RAW &nbsp;·&nbsp; INTENSITY &nbsp;·&nbsp;</span>
+        <span>TECHNO &nbsp;·&nbsp; HARDCORE &nbsp;·&nbsp; BEATS &nbsp;·&nbsp; ENERGY &nbsp;·&nbsp; DOCTOR GRUBER &nbsp;·&nbsp; DARK &nbsp;·&nbsp; RAW &nbsp;·&nbsp; INTENSITY &nbsp;·&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="hero__scroll animate-in" data-delay="4">
+      <span class="mono">scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS RIBBON -->
+  <div class="stats-ribbon">
+    <div class="container">
+      <div class="stats-ribbon__grid">
+        <div class="stats-ribbon__item">
+          <span class="stats-ribbon__num" data-count="5">0</span>
+          <span class="stats-ribbon__unit">YRS</span>
+          <span class="stats-ribbon__label">Production</span>
+        </div>
+        <div class="stats-ribbon__divider"></div>
+        <div class="stats-ribbon__item">
+          <span class="stats-ribbon__num" data-count="1">0</span>
+          <span class="stats-ribbon__unit">+ YR</span>
+          <span class="stats-ribbon__label">DJing Live</span>
+        </div>
+        <div class="stats-ribbon__divider"></div>
+        <div class="stats-ribbon__item">
+          <span class="stats-ribbon__num" data-count="20">0</span>
+          <span class="stats-ribbon__unit">+</span>
+          <span class="stats-ribbon__label">Live Sets</span>
+        </div>
+        <div class="stats-ribbon__divider"></div>
+        <div class="stats-ribbon__item">
+          <span class="stats-ribbon__num" data-count="140">0</span>
+          <span class="stats-ribbon__unit">+</span>
+          <span class="stats-ribbon__label">BPM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MUSIC PLAYER -->
+  <section class="music-section">
+    <div class="container">
+      <div class="music-section__inner reveal">
+        <div class="music-section__label">
+          <span class="mono accent-light">// Listen</span>
+          <div class="music-section__bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="music-section__player">
+          <iframe
+            src="https://open.spotify.com/embed/artist/6rdnDVTXYaUk90MarWWna5?utm_source=generator&theme=0"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="doctor gruber on Spotify"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING GIGS -->
+  <section class="gigs section" id="gigs">
+    <div class="container">
+
+      <div class="gigs__header">
+        <div>
+          <div class="section__label reveal">
+            <span class="mono accent-light">// Upcoming</span>
+          </div>
+          <h2 class="section__title reveal">
+            Nadcházející<br /><span class="accent-text">akce.</span>
+            <span class="title-ghost" aria-hidden="true">GIGS</span>
+          </h2>
+        </div>
+        <a href="booking.html" class="btn btn--ghost reveal">
+          <span>Chci tě bookovat</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="gigs__list">
+
+        <article class="gig reveal">
+          <span class="gig__num mono">01</span>
+          <div class="gig__date">
+            <b class="gig__day">25</b>
+            <div class="gig__date-meta">
+              <span class="mono">JUL</span>
+              <span class="mono">2026</span>
+            </div>
+          </div>
+          <div class="gig__info">
+            <h3 class="gig__title">Open Air @ Šternberský dvůr</h3>
+            <p class="gig__venue mono"><i class="fas fa-location-dot"></i> Praha, CZ</p>
+          </div>
+          <div class="gig__tags">
+            <span class="gig__tag mono">Open Air</span>
+            <span class="gig__tag mono">Techno</span>
+          </div>
+          <div class="gig__status gig__status--confirmed">
+            <span class="gig__dot"></span>
+            <span class="mono">Potvrzeno</span>
+          </div>
+          <a href="booking.html" class="btn btn--ghost btn--sm gig__cta">
+            <span>Detail</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="gig reveal">
+          <span class="gig__num mono">02</span>
+          <div class="gig__date">
+            <b class="gig__day">29</b>
+            <div class="gig__date-meta">
+              <span class="mono">AUG</span>
+              <span class="mono">2026</span>
+            </div>
+          </div>
+          <div class="gig__info">
+            <h3 class="gig__title">Open Air @ Šternberský dvůr</h3>
+            <p class="gig__venue mono"><i class="fas fa-location-dot"></i> Praha, CZ</p>
+          </div>
+          <div class="gig__tags">
+            <span class="gig__tag mono">Open Air</span>
+            <span class="gig__tag mono">Techno</span>
+          </div>
+          <div class="gig__status gig__status--confirmed">
+            <span class="gig__dot"></span>
+            <span class="mono">Potvrzeno</span>
+          </div>
+          <a href="booking.html" class="btn btn--ghost btn--sm gig__cta">
+            <span>Detail</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section class="home-about section">
+    <div class="container">
+      <div class="home-about__grid">
+        <div class="home-about__photo reveal">
+          <div class="home-about__frame">
+            <picture>
+              <source type="image/webp" srcset="foto-promo-portrait-sm.webp 800w, foto-promo-portrait.webp 6000w" sizes="(max-width: 768px) 100vw, 45vw" />
+              <img src="foto-promo-portrait.jpg" alt="doctor gruber" loading="lazy" decoding="async" width="6000" height="4000" />
+            </picture>
+            <div class="home-about__frame-corner home-about__frame-corner--tl"></div>
+            <div class="home-about__frame-corner home-about__frame-corner--br"></div>
+          </div>
+        </div>
+        <div class="home-about__text">
+          <div class="section__label reveal">
+            <span class="mono accent-light">// WHO IS</span>
+          </div>
+          <h2 class="section__title reveal">
+            From the studio<br />to the <span class="accent-text">dancefloor.</span>
+            <span class="title-ghost" aria-hidden="true">ABOUT</span>
+          </h2>
+          <p class="home-about__bio reveal">
+            Za přezdívkou <strong>doctor gruber</strong> stojí člověk posedlý zvukem.
+            Pět let ve studiu, přes rok za decky — techno, hardcore a energie, která nepustí.
+          </p>
+          <p class="home-about__bio reveal">
+            Každý set je jiný. Každý set je plný.
+          </p>
+          <div class="home-about__tags reveal">
+            <span class="tag">Techno</span>
+            <span class="tag">Hardcore</span>
+            <span class="tag">Industrial</span>
+            <span class="tag">Dark Electro</span>
+          </div>
+          <a href="about.html" class="btn btn--ghost reveal" style="margin-top: 32px; display: inline-flex;">
+            <span>Full Story</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GENRE STRIP -->
+  <div class="genre-strip" aria-hidden="true">
+    <div class="genre-strip__track">
+      <span>TECHNO</span><span class="genre-strip__dot">✦</span>
+      <span>HARDCORE</span><span class="genre-strip__dot">✦</span>
+      <span>INDUSTRIAL</span><span class="genre-strip__dot">✦</span>
+      <span>DARK ELECTRO</span><span class="genre-strip__dot">✦</span>
+      <span>BEATMAKER</span><span class="genre-strip__dot">✦</span>
+      <span>PRODUCER</span><span class="genre-strip__dot">✦</span>
+      <span>LIVE SETS</span><span class="genre-strip__dot">✦</span>
+      <span>RAW ENERGY</span><span class="genre-strip__dot">✦</span>
+      <span>TECHNO</span><span class="genre-strip__dot">✦</span>
+      <span>HARDCORE</span><span class="genre-strip__dot">✦</span>
+      <span>INDUSTRIAL</span><span class="genre-strip__dot">✦</span>
+      <span>DARK ELECTRO</span><span class="genre-strip__dot">✦</span>
+      <span>BEATMAKER</span><span class="genre-strip__dot">✦</span>
+      <span>PRODUCER</span><span class="genre-strip__dot">✦</span>
+      <span>LIVE SETS</span><span class="genre-strip__dot">✦</span>
+      <span>RAW ENERGY</span><span class="genre-strip__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- GALLERY PREVIEW -->
+  <section class="home-gallery section">
+    <div class="container">
+      <div class="home-gallery__header reveal">
+        <div>
+          <div class="section__label">
+            <span class="mono accent-light">// GALLERY</span>
+          </div>
+          <h2 class="section__title">Behind the <span class="accent-text">Decks.</span></h2>
+        </div>
+        <a href="gallery.html" class="btn btn--ghost">
+          <span>View All Photos</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="home-gallery__grid">
+        <div class="home-gallery__item home-gallery__item--tall reveal">
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-1-sm.webp 800w, foto-v-klubu-1.webp 1024w" sizes="(max-width: 768px) 100vw, 33vw" />
+            <img src="foto-v-klubu-1.jpg" alt="doctor gruber live set" loading="lazy" decoding="async" style="object-position: center 15%;" width="1024" height="1536" />
+          </picture>
+          <div class="gallery__item-overlay">
+            <div class="gallery__item-meta">
+              <span class="gallery__item-label">Live Set</span>
+              <span class="gallery__item-year mono">2025</span>
+            </div>
+          </div>
+        </div>
+        <div class="home-gallery__col">
+          <div class="home-gallery__item reveal">
+            <picture>
+              <source type="image/webp" srcset="foto-v-klubu-2-sm.webp 800w, foto-v-klubu-2.webp 1440w" sizes="(max-width: 768px) 100vw, 25vw" />
+              <img src="foto-v-klubu-2.jpg" alt="Promo" loading="lazy" decoding="async" style="object-position: center top;" width="1440" height="1920" />
+            </picture>
+            <div class="gallery__item-overlay">
+              <div class="gallery__item-meta">
+                <span class="gallery__item-label">Promo</span>
+                <span class="gallery__item-year mono">2025</span>
+              </div>
+            </div>
+          </div>
+          <div class="home-gallery__item reveal">
+            <picture>
+              <source type="image/webp" srcset="foto-v-klubu-4-sm.webp 800w, foto-v-klubu-4.webp 1608w" sizes="(max-width: 768px) 100vw, 25vw" />
+              <img src="foto-v-klubu-4.jpg" alt="Club Merlin" loading="lazy" decoding="async" style="object-position: center center;" width="1608" height="1068" />
+            </picture>
+            <div class="gallery__item-overlay">
+              <div class="gallery__item-meta">
+                <span class="gallery__item-label">Club Merlin</span>
+                <span class="gallery__item-year mono">2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING CTA -->
+  <section class="home-cta">
+    <div class="home-cta__bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="home-cta__inner reveal">
+        <p class="mono accent-light">// READY TO BOOK?</p>
+        <h2 class="home-cta__title">Let's make<br /><span class="accent-text">something heavy.</span></h2>
+        <p class="home-cta__desc">Máš event, klub nebo festival? Napiš mi — odpovím do 48 hodin.</p>
+        <div class="home-cta__btns">
+          <a href="booking.html" class="btn btn--accent">
+            <span>Book Now</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="https://www.instagram.com/doctor__gruber_/" class="btn btn--ghost" target="_blank" rel="noopener">
+            <i class="fab fa-instagram"></i>
+            <span>@doctor__gruber_</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <a href="index.html"><span class="mono accent-light">doctor gruber</span></a>
+          <p class="footer__tagline">Move Different. Stand Apart.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+        </nav>
+        <div class="footer__right">
+          <div class="footer__socials">
+            <a href="https://www.instagram.com/doctor__gruber_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+          </div>
+          <a href="mailto:gruberhonzab095@gmail.com" class="footer__email mono">gruberhonzab095@gmail.com</a>
+          <p class="mono footer__copy">© <span class="year"></span> doctor gruber</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

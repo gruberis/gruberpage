@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="doctor gruber — Booking. Zarezervuj DJ sety na kluby, festivaly a soukromé akce." />
+  <title>Booking — doctor gruber</title>
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="doctor gruber" />
+  <meta property="og:title"       content="Booking — doctor gruber" />
+  <meta property="og:description" content="Zarezervuj DJ sety na kluby, festivaly a soukromé akce. Odpovím do 48 hodin." />
+  <meta property="og:url"         content="https://doctorgruber.cz/booking.html" />
+  <meta property="og:image"       content="https://doctorgruber.cz/foto-hero-background.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card"       content="summary_large_image" />
+  <meta name="twitter:title"      content="Booking — doctor gruber" />
+  <meta name="twitter:image"      content="https://doctorgruber.cz/foto-hero-background.jpg" />
+  <link rel="preload" as="image" href="foto-hero-background.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-subpage">
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-text glitch" data-text="dg">dg</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="booking.html" class="nav__link is-active">Booking</a></li>
+      </ul>
+      <a href="booking.html" class="btn btn--accent btn--sm nav__cta">Book Now</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero__bg">
+      <picture>
+        <source type="image/webp" srcset="foto-hero-background-sm.webp 800w, foto-hero-background.webp 842w" sizes="100vw" />
+        <img src="foto-hero-background.jpg" alt="booking" style="object-position: center 30%;" width="842" height="1181" />
+      </picture>
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero__content">
+        <p class="page-hero__label mono">// 03 — Booking</p>
+        <h1 class="page-hero__title">Book<br /><span class="accent-text">Doctor Gruber.</span></h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHAT YOU GET -->
+  <section class="booking-features section">
+    <div class="container">
+      <div class="section__label reveal">
+        <span class="mono accent-light">// What you get</span>
+      </div>
+      <h2 class="section__title reveal">
+        Proč <span class="accent-text">doctor gruber?</span>
+        <span class="title-ghost" aria-hidden="true">BOOK</span>
+      </h2>
+      <div class="booking-features__grid">
+        <div class="feature-card reveal" data-index="01">
+          <div class="feature-card__icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Čistá energie</h3>
+          <p>Každý set je nabitý od začátku do konce. Žádné výplně, žádné kompromisy — jen tvrdý, funkční mix.</p>
+        </div>
+        <div class="feature-card reveal" data-index="02">
+          <div class="feature-card__icon">
+            <i class="fas fa-sliders-h"></i>
+          </div>
+          <h3>Přizpůsobení setu</h3>
+          <p>Techno, hardcore nebo industrial — přizpůsobím set tvé akci, prostoru a publiku.</p>
+        </div>
+        <div class="feature-card reveal" data-index="03">
+          <div class="feature-card__icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>Flexibilní délka</h3>
+          <p>Od 1 hodiny po celonočního resident DJe. Domlouváme individuálně podle tvých potřeb.</p>
+        </div>
+        <div class="feature-card reveal" data-index="04">
+          <div class="feature-card__icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>Rychlá komunikace</h3>
+          <p>Odpovím do 48 hodin. Vše domluvíme přes zprávu — jasně, bez zbytečného zdržování.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING TYPES -->
+  <section class="booking-types section">
+    <div class="container">
+      <div class="section__label reveal">
+        <span class="mono accent-light">// Typy akcí</span>
+      </div>
+      <div class="booking-types__grid">
+        <div class="booking-type reveal">
+          <span class="booking-type__tag mono">Club Night</span>
+          <h3>Klubové akce</h3>
+          <p>Pravidelné residence, one-night eventy, support sloty. Ideální formát — techno dancefloor, tmavé prostory.</p>
+          <ul class="booking-type__list">
+            <li><i class="fas fa-check"></i> BPM 130–160</li>
+            <li><i class="fas fa-check"></i> Set 1–3 hod</li>
+            <li><i class="fas fa-check"></i> Techno / Hardcore</li>
+          </ul>
+        </div>
+        <div class="booking-type reveal">
+          <span class="booking-type__tag mono">Festival</span>
+          <h3>Festivaly & Open Air</h3>
+          <p>Venkovní stage, afters nebo alternativní scény. Přizpůsobím sound i setup prostředí.</p>
+          <ul class="booking-type__list">
+            <li><i class="fas fa-check"></i> Flexibilní BPM</li>
+            <li><i class="fas fa-check"></i> Set 45–90 min</li>
+            <li><i class="fas fa-check"></i> Stage experience</li>
+          </ul>
+        </div>
+        <div class="booking-type reveal">
+          <span class="booking-type__tag mono">Private</span>
+          <h3>Soukromé akce</h3>
+          <p>Narozeniny, párty, firemní eventy. Po domluvě i jiné žánry — záleží na přání.</p>
+          <ul class="booking-type__list">
+            <li><i class="fas fa-check"></i> Libovolný žánr</li>
+            <li><i class="fas fa-check"></i> Set dle dohody</li>
+            <li><i class="fas fa-check"></i> Přizpůsobení</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section section">
+    <div class="container">
+      <div class="faq-section__grid">
+        <div>
+          <div class="section__label reveal">
+            <span class="mono accent-light">// FAQ</span>
+          </div>
+          <h2 class="section__title reveal">Časté<br /><span class="accent-text">otázky.</span></h2>
+        </div>
+        <div class="faq" id="faq">
+
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Jak dlouho dopředu musím rezervovat?</span>
+              <i class="fas fa-plus faq__icon"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Ideálně 2–4 týdny předem, aby byl prostor na přípravu a komunikaci. Pro velké akce klidně i dřív. U termínů na last-minute základu záleží na dostupnosti — piš mi co nejdřív.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Hraješ jen techno a hardcore?</span>
+              <i class="fas fa-plus faq__icon"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Primárně ano — to je moje srdcovka a kde podávám nejlepší výkon. Na soukromé akce jsem ale schopen přizpůsobit se dalším žánrům. Vždy rádi probereme, co tvoje akce potřebuje.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Jaká je tvoje platební politika?</span>
+              <i class="fas fa-plus faq__icon"></i>
+            </button>
+            <div class="faq__answer">
+              <p>Ceny domlouváme individuálně — záleží na délce setu, typu akce a vzdálenosti. Standardně záloha při potvrzení termínu, zbytek v den akce. Vše smluvně potvrzeno.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="booking-form-section section" id="contact">
+    <div class="container">
+      <div class="booking-form__grid">
+
+        <div class="booking-form__info reveal">
+          <div class="section__label">
+            <span class="mono accent-light">// Kontakt</span>
+          </div>
+          <h2 class="section__title">
+            Napiš mi.<span class="title-ghost" aria-hidden="true">FORM</span>
+          </h2>
+          <p class="booking-form__desc">
+            Vyplň formulář a ozvu se do 48 hodin s detaily a cenou.
+            Nebo napiš rovnou — mail nebo Instagram.
+          </p>
+          <div class="booking-form__socials">
+            <a href="mailto:gruberhonzab095@gmail.com" class="social-link social-link--email">
+              <i class="fas fa-envelope"></i>
+              <span>gruberhonzab095@gmail.com</span>
+            </a>
+            <a href="https://www.instagram.com/doctor__gruber_/" class="social-link" target="_blank" rel="noopener">
+              <i class="fab fa-instagram"></i>
+              <span>@doctor__gruber_</span>
+            </a>
+            <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" class="social-link" target="_blank" rel="noopener">
+              <i class="fab fa-spotify"></i>
+              <span>Spotify</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap reveal">
+          <form class="contact__form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Jméno</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Tvoje jméno" autocomplete="off" />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="tvuj@email.cz" autocomplete="off" />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="eventType">Typ akce</label>
+                <select id="eventType" name="eventType" class="form-input form-select">
+                  <option value="" disabled selected>Vyber...</option>
+                  <option value="club">Club Night</option>
+                  <option value="festival">Festival / Open Air</option>
+                  <option value="private">Soukromá akce</option>
+                  <option value="other">Jiné</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="date">Datum akce</label>
+                <input type="date" id="date" name="date" class="form-input" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="venue">Místo / Venue</label>
+              <input type="text" id="venue" name="venue" class="form-input" placeholder="Název klubu, města nebo venue" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="setup">
+                Tech rider — vybavení
+                <span class="form-label__hint mono">// nutné pro přípravu setu</span>
+              </label>
+              <select id="setup" name="tech_rider" class="form-input form-select">
+                <option value="" disabled selected>Vyber setup...</option>
+                <option value="club-cdj-pro">Klub zajistí profi CDJ setup (CDJ 2000 NXS2 + DJM-900 NXS2)</option>
+                <option value="club-cdj-basic">Klub zajistí základní CDJ setup (CDJ 1000/2000 + mixer)</option>
+                <option value="own-ddj">Přinesu si vlastní Pioneer DDJ-FLX4</option>
+                <option value="venue-custom">Venue má vlastní setup — upřesním v detailech</option>
+                <option value="discuss">Vybavení ještě neřešeno — probereme</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Detaily akce</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Délka setu, očekávaná kapacita, žánrové preference, atmosféra akce..." rows="5"></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn--accent btn--full" id="submitBtn">
+              <span class="btn__text">Odeslat poptávku</span>
+              <span class="btn__loading" style="display:none;">
+                <i class="fas fa-spinner fa-spin"></i> Odesílám...
+              </span>
+              <i class="fas fa-arrow-right btn__icon"></i>
+            </button>
+
+            <div class="form-success" id="formSuccess" style="display:none;">
+              <i class="fas fa-check-circle"></i>
+              <span>Zpráva odeslána! Ozvu se do 48 hodin.</span>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <a href="index.html"><span class="mono accent-light">doctor gruber</span></a>
+          <p class="footer__tagline">Move Different. Stand Apart.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+        </nav>
+        <div class="footer__right">
+          <div class="footer__socials">
+            <a href="https://www.instagram.com/doctor__gruber_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+          </div>
+          <a href="mailto:gruberhonzab095@gmail.com" class="footer__email mono">gruberhonzab095@gmail.com</a>
+          <p class="mono footer__copy">© <span class="year"></span> doctor gruber</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

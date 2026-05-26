@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="doctor gruber — Gallery. Fotky z živých vystoupení a club setů." />
+  <title>Gallery — doctor gruber</title>
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="doctor gruber" />
+  <meta property="og:title"       content="Gallery — doctor gruber" />
+  <meta property="og:description" content="Fotky z živých vystoupení a club setů." />
+  <meta property="og:url"         content="https://doctorgruber.cz/gallery.html" />
+  <meta property="og:image"       content="https://doctorgruber.cz/foto-v-klubu-3.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card"       content="summary_large_image" />
+  <meta name="twitter:title"      content="Gallery — doctor gruber" />
+  <meta name="twitter:image"      content="https://doctorgruber.cz/foto-v-klubu-3.jpg" />
+  <link rel="preload" as="image" href="foto-v-klubu-3.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-subpage">
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-text glitch" data-text="dg">dg</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="gallery.html" class="nav__link is-active">Gallery</a></li>
+        <li><a href="booking.html" class="nav__link">Booking</a></li>
+      </ul>
+      <a href="booking.html" class="btn btn--accent btn--sm nav__cta">Book Now</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero__bg">
+      <picture>
+        <source type="image/webp" srcset="foto-v-klubu-3-sm.webp 800w, foto-v-klubu-3.webp 4000w" sizes="100vw" />
+        <img src="foto-v-klubu-3.jpg" alt="gallery" style="object-position: center 25%;" width="4000" height="6000" />
+      </picture>
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero__content">
+        <p class="page-hero__label mono">// 02 — Gallery</p>
+        <h1 class="page-hero__title">Behind<br /><span class="accent-text">the Decks.</span></h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery-page section">
+    <div class="container">
+
+      <div class="gallery-page__header reveal">
+        <p class="gallery-page__count mono accent-light">04 fotografií</p>
+        <p class="gallery-page__hint mono">Klikni na fotku pro zvětšení</p>
+      </div>
+
+      <!-- MAIN GRID: 3 portréty + landscape pruh -->
+      <div class="gallery__grid">
+
+        <div class="gallery__item reveal">
+          <span class="gallery__num mono">01</span>
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-1-sm.webp 800w, foto-v-klubu-1.webp 1024w" sizes="(max-width: 768px) 100vw, 33vw" />
+            <img src="foto-v-klubu-1.jpg" alt="doctor gruber live set" loading="lazy" decoding="async" style="object-position: center 15%;" width="1024" height="1536" />
+          </picture>
+          <div class="gallery__item-overlay">
+            <div class="gallery__item-meta">
+              <span class="gallery__item-label">Live Set</span>
+              <span class="gallery__item-year mono">2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item reveal">
+          <span class="gallery__num mono">02</span>
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-2-sm.webp 800w, foto-v-klubu-2.webp 1440w" sizes="(max-width: 768px) 100vw, 33vw" />
+            <img src="foto-v-klubu-2.jpg" alt="Promo Shoot" loading="lazy" decoding="async" style="object-position: center top;" width="1440" height="1920" />
+          </picture>
+          <div class="gallery__item-overlay">
+            <div class="gallery__item-meta">
+              <span class="gallery__item-label">Promo Shoot</span>
+              <span class="gallery__item-year mono">2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item reveal">
+          <span class="gallery__num mono">03</span>
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-3-sm.webp 800w, foto-v-klubu-3.webp 4000w" sizes="(max-width: 768px) 100vw, 33vw" />
+            <img src="foto-v-klubu-3.jpg" alt="Backstage" loading="lazy" decoding="async" style="object-position: center 25%;" width="4000" height="6000" />
+          </picture>
+          <div class="gallery__item-overlay">
+            <div class="gallery__item-meta">
+              <span class="gallery__item-label">Backstage</span>
+              <span class="gallery__item-year mono">2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--wide reveal">
+          <span class="gallery__num mono">04</span>
+          <picture>
+            <source type="image/webp" srcset="foto-v-klubu-4-sm.webp 800w, foto-v-klubu-4.webp 1608w" sizes="(max-width: 768px) 100vw, 100vw" />
+            <img src="foto-v-klubu-4.jpg" alt="Club Merlin" loading="lazy" decoding="async" style="object-position: center 40%;" width="1608" height="1068" />
+          </picture>
+          <div class="gallery__item-overlay">
+            <div class="gallery__item-meta">
+              <span class="gallery__item-label">Club Merlin</span>
+              <span class="gallery__item-year mono">2024</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ADD MORE notice -->
+      <div class="gallery-more reveal">
+        <div class="gallery-more__inner">
+          <i class="fas fa-plus"></i>
+          <p>Více fotek přibyde brzy</p>
+          <a href="https://www.instagram.com/doctor__gruber_/" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">
+            <i class="fab fa-instagram"></i>
+            <span>Sleduj @doctor__gruber_</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <a href="index.html"><span class="mono accent-light">doctor gruber</span></a>
+          <p class="footer__tagline">Move Different. Stand Apart.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+        </nav>
+        <div class="footer__right">
+          <div class="footer__socials">
+            <a href="https://www.instagram.com/doctor__gruber_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+          </div>
+          <a href="mailto:gruberhonzab095@gmail.com" class="footer__email mono">gruberhonzab095@gmail.com</a>
+          <p class="mono footer__copy">© <span class="year"></span> doctor gruber</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

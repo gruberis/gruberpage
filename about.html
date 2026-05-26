@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="doctor gruber — O mně. DJ & Producer. Příběh od beatmakingu k živým techno setům." />
+  <title>About — doctor gruber</title>
+  <meta property="og:type"        content="profile" />
+  <meta property="og:site_name"   content="doctor gruber" />
+  <meta property="og:title"       content="O mně — doctor gruber" />
+  <meta property="og:description" content="5 let produkce. Přes rok za decky. Techno, hardcore a energie, která nepustí." />
+  <meta property="og:url"         content="https://doctorgruber.cz/about.html" />
+  <meta property="og:image"       content="https://doctorgruber.cz/foto-promo-portrait.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card"       content="summary_large_image" />
+  <meta name="twitter:title"      content="O mně — doctor gruber" />
+  <meta name="twitter:image"      content="https://doctorgruber.cz/foto-promo-portrait.jpg" />
+  <link rel="preload" as="image" href="foto-v-klubu-1.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-subpage">
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-text glitch" data-text="dg">dg</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="about.html" class="nav__link is-active">About</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="booking.html" class="nav__link">Booking</a></li>
+      </ul>
+      <a href="booking.html" class="btn btn--accent btn--sm nav__cta">Book Now</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero__bg">
+      <picture>
+        <source type="image/webp" srcset="foto-v-klubu-1-sm.webp 800w, foto-v-klubu-1.webp 1024w" sizes="100vw" />
+        <img src="foto-v-klubu-1.jpg" alt="doctor gruber" style="object-position: center 20%;" width="1024" height="1536" />
+      </picture>
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero__content">
+        <p class="page-hero__label mono">// 01 — About</p>
+        <h1 class="page-hero__title">The<br /><span class="accent-text">Artist.</span></h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- STORY SECTION -->
+  <section class="about-story section">
+    <div class="container">
+      <div class="about-story__grid">
+
+        <div class="about-story__photo reveal">
+          <div class="about-story__frame">
+            <picture>
+              <source type="image/webp" srcset="foto-promo-portrait-sm.webp 800w, foto-promo-portrait.webp 6000w" sizes="(max-width: 768px) 100vw, 45vw" />
+              <img src="foto-promo-portrait.jpg" alt="doctor gruber portrait" style="object-position: center 20%;" loading="lazy" decoding="async" width="6000" height="4000" />
+            </picture>
+            <div class="about-story__frame-corner about-story__frame-corner--tl"></div>
+            <div class="about-story__frame-corner about-story__frame-corner--br"></div>
+          </div>
+          <!-- Floating label -->
+          <div class="about-story__badge">
+            <span class="mono">Est. 2019</span>
+          </div>
+        </div>
+
+        <div class="about-story__text">
+          <div class="section__label reveal">
+            <span class="mono accent-light">// Story</span>
+          </div>
+          <h2 class="section__title reveal">
+            Posedlost<br /><span class="accent-text">zvukem.</span>
+            <span class="title-ghost" aria-hidden="true">STORY</span>
+          </h2>
+          <div class="about-story__body">
+            <p class="reveal">
+              Za přezdívkou <strong>doctor gruber</strong> stojí člověk, pro kterého hudba není jen koníček —
+              je to způsob myšlení. Začínal jsem ve studiu, kde jsem pět let rozkládal zvuky na části,
+              experimentoval s rytmy a hledal vlastní identitu jako beatmaker a producent.
+            </p>
+            <p class="reveal">
+              Pak přišel zlomový moment: první set za decky. Okamžik, kdy jsem pochopil, že energie,
+              kterou jsem roky skládal ve studiu, patří na dancefloor. Přes rok aktivně hraji živě —
+              techno, hardcore, industrial. Každý set je cesta.
+            </p>
+            <p class="reveal">
+              Moje hudba je tvrdá, hypnotická a nabitá. Nejsem tu pro kompromisy —
+              jsem tu, abych ti sbalil mozek do kapsy.
+            </p>
+          </div>
+
+          <div class="about-story__quote reveal">
+            <blockquote>
+              "Každý set je jiný. Každý set je plný."
+            </blockquote>
+            <cite class="mono">— doctor gruber</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section section">
+    <div class="container">
+      <div class="section__label reveal">
+        <span class="mono accent-light">// Journey</span>
+      </div>
+      <h2 class="section__title reveal">
+        Milníky.<span class="title-ghost" aria-hidden="true">TIME</span>
+      </h2>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__year mono">2019</div>
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <h3>První studio session</h3>
+            <p>Začátek cesty jako beatmaker. DAW, samples a nekonečné experimentování s rytmy a texturami.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__year mono">2020–23</div>
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <h3>Roky produkce</h3>
+            <p>Hundredky hodin ve studiu. Beaty, experimenty s dark electronics a postupný vývoj vlastního zvuku.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__year mono">2024</div>
+          <div class="timeline__dot timeline__dot--accent"></div>
+          <div class="timeline__content">
+            <h3>První live DJ set</h3>
+            <p>Přechod od produkce k živému vystoupení. První set za decky — začátek nové kapitoly.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__year mono">2025</div>
+          <div class="timeline__dot timeline__dot--accent"></div>
+          <div class="timeline__content">
+            <h3>Aktivní performer</h3>
+            <p>Pravidelná vystoupení na klubových akcích. Techno, hardcore, industrial — na plný výkon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS + GENRES -->
+  <section class="about-stats section">
+    <div class="container">
+      <div class="about-stats__grid">
+        <div class="about-stats__numbers reveal">
+          <div class="section__label">
+            <span class="mono accent-light">// Numbers</span>
+          </div>
+          <div class="stat-row">
+            <div class="stat-big">
+              <span class="stat-big__num" data-count="5">0</span>
+              <span class="stat-big__unit">YRS</span>
+              <span class="stat-big__label">Produkce</span>
+            </div>
+            <div class="stat-big">
+              <span class="stat-big__num" data-count="1">0</span>
+              <span class="stat-big__unit">+ YR</span>
+              <span class="stat-big__label">DJing</span>
+            </div>
+            <div class="stat-big">
+              <span class="stat-big__num" data-count="20">0</span>
+              <span class="stat-big__unit">+</span>
+              <span class="stat-big__label">Live Sets</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats__genres reveal">
+          <div class="section__label">
+            <span class="mono accent-light">// Genres</span>
+          </div>
+          <div class="genre-grid">
+            <div class="genre-card">
+              <span class="genre-card__icon"><i class="fas fa-wave-square"></i></span>
+              <h4>Techno</h4>
+              <p>Dark, industrial, hypnotic. BPM 130–145.</p>
+            </div>
+            <div class="genre-card">
+              <span class="genre-card__icon"><i class="fas fa-bolt"></i></span>
+              <h4>Hardcore</h4>
+              <p>Těžké beaty, tvrdá energie. BPM 160+.</p>
+            </div>
+            <div class="genre-card">
+              <span class="genre-card__icon"><i class="fas fa-microchip"></i></span>
+              <h4>Industrial</h4>
+              <p>Syrovost, hluky a textura jako základ.</p>
+            </div>
+            <div class="genre-card">
+              <span class="genre-card__icon"><i class="fas fa-record-vinyl"></i></span>
+              <h4>Beatmaking</h4>
+              <p>Vlastní produkce, studio, experimenty.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="home-cta">
+    <div class="home-cta__bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="home-cta__inner reveal">
+        <p class="mono accent-light">// NEXT STEP</p>
+        <h2 class="home-cta__title">Chceš mě<br /><span class="accent-text">na svém eventu?</span></h2>
+        <div class="home-cta__btns">
+          <a href="booking.html" class="btn btn--accent">
+            <span>Booking</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="gallery.html" class="btn btn--ghost">
+            <span>Gallery</span>
+            <i class="fas fa-images"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <a href="index.html"><span class="mono accent-light">doctor gruber</span></a>
+          <p class="footer__tagline">Move Different. Stand Apart.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+        </nav>
+        <div class="footer__right">
+          <div class="footer__socials">
+            <a href="https://www.instagram.com/doctor__gruber_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://open.spotify.com/artist/6rdnDVTXYaUk90MarWWna5?si=aIaTfs6aRjmLhjyA75eFHA" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+          </div>
+          <a href="mailto:gruberhonzab095@gmail.com" class="footer__email mono">gruberhonzab095@gmail.com</a>
+          <p class="mono footer__copy">© <span class="year"></span> doctor gruber</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
